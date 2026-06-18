@@ -1,0 +1,12 @@
+# Environment Variables
+.env
+
+# Database Files
+*.db
+*.sqlite
+
+# All Data
+Databases/
+Raw_Data/
+Processed/
+Word_Clouds/
